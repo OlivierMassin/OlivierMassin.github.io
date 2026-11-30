@@ -90,7 +90,7 @@ a.t:hover{text-decoration:underline!important;text-underline-offset:3px}
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":8200}}'>
 class Component extends DCLogic {
 renderVals() {
-const P = (t, ref, id, th, pdf) => ({ t: t, ref: ref, th: th, rec: "https://philpapers.org/rec/" + id, pdf: "https://philpapers.org/archive/" + (pdf || id), hasPdf: pdf !== false, url: (typeof pdf === "string" && pdf.slice(-4) === ".pdf") ? pdf : pdf === false ? "https://philpapers.org/rec/" + id : "https://philpapers.org/archive/" + (pdf || id), draft: false, badge: "" });
+const P = (t, ref, id, th, pdf) => ({ t: t, ref: ref, th: th, rec: "https://philpapers.org/rec/" + id, pdf: "https://philpapers.org/archive/" + (pdf || id), hasPdf: pdf !== false, url: (typeof pdf === "string" && (pdf.slice(-4) === ".pdf" || pdf.slice(0, 4) === "http")) ? pdf : pdf === false ? "https://philpapers.org/rec/" + id : "https://philpapers.org/archive/" + (pdf || id), draft: false, badge: "" });
 const D = (badge, t, ref, id, th, pdf) => Object.assign(P(t, ref, id, th, pdf), { draft: true, badge: badge });
 const N = false;
 const themes = [
@@ -112,6 +112,7 @@ P("So Close and Yet So Far, Reinach and Gilbert on Promises", "Reinach and the F
 P("Games without Rules", "Philosophy and Phenomenological Research, 2026 · avec A. Declos", "DECGWR", "Contrairement à une thèse courante, les règles ne sont pas essentielles au jeu ; seuls les obstacles le sont. Les règles ne sont qu’un moyen parmi d’autres d’introduire des obstacles.", N)
 ]},
 { id: "affects", name: "Affects : émotions, plaisir, douleur", pole: "", items: [
+P("Mixed Feelings Defended: The Possibility, Reality, and Ubiquity of Mixed Affects", "Topoi, à paraître", "TOPOI-MF", "Éprouver à la fois du plaisir et du déplaisir est possible, réel et omniprésent : leur contrariété est sauve dès qu’on distingue la personne des épisodes qui portent les valeurs hédoniques.", "https://doi.org/10.1007/s11245-026-10513-3"),
 P("The Case for the Reactive View of Emotion", "Erkenntnis, à paraître · avec J. M. Müller", "MLLTCF", "Les émotions ne sont pas des perceptions de valeurs, mais des réactions à ce qui apparaît comme ayant de la valeur.", N),
 P("The Reactive Theory of Emotions", "European Journal of Philosophy, 2023", "MASTRT-6", "Les émotions ne sont ni des jugements ni des perceptions de valeurs : ce sont des réactions à des valeurs appréhendées."),
 P("Pleasure and Its Contraries", "Review of Philosophy and Psychology, 2014", "MASPAI-3", "Le plaisir a deux contraires naturels : le déplaisir et l’indifférence hédonique."),
@@ -126,6 +127,7 @@ D("prépublication", "The Nature of Pleasantness", "Swiss Philosophical Preprint
 D("prépublication", "In Defence of Mixed Feelings", "Swiss Philosophical Preprints, 2008", "MASIDO-5", "Les sentiments mêlés sont non seulement possibles, mais répandus.")
 ]},
 { id: "effort", name: "Effort, action et jeux", pole: "", items: [
+P("Effort and Knowledge of Abilities", "The Epistemology of Ability, OUP, à paraître", "OUP-EKA", "Savoir ce que l’on fait, même une seule fois, nous met souvent en position de savoir que nous sommes capables d’autres actions, dissemblables.", "https://philpapers.org/s/%22Effort%20and%20Knowledge%20of%20Abilities%22"),
 P("The Nature and Difficulty of Physical Efforts", "Synthese, 2024", "MASTNA-4", "Faire un effort, c’est exercer une force pour mouvoir un objet ou le maintenir au repos ; sa difficulté ne se réduit pas à l’intensité de la force."),
 P("Towards a Definition of Efforts", "Motivation Science, 2017", "MASTAD-2", "L’effort mérite une définition explicite, et la meilleure candidate est une définition par les forces."),
 P("Efforts and Their Feelings", "Philosophy Compass, 2022 · avec J. P. Bermúdez", "BEREAT-31", "L’effort et le sentiment d’effort sont deux choses distinctes, et la confusion des deux fausse bien des débats."),
@@ -143,6 +145,7 @@ P("The Interconnection between Artifacts and Realizable Entities", "JOWO, 2024 �
 P("Common Core Conformant Definitions for an Ontology of Commercial Exchange", "SOLEE, 2021 · avec E. Merrell, B. Smith", "MERCCC", "Des définitions de l’échange commercial compatibles avec les Common Core Ontologies.")
 ]},
 { id: "metaphysique", name: "Métaphysique", pole: "Métaphysique et philosophie de l’esprit", items: [
+P("Artifact Kinds, Functions, and Capacities", "American Philosophical Quarterly, 2027 · avec K. Koslicki", "APQ-AK", "", "https://scholarlypublishingcollective.org/uip/apq"),
 P("Determinables and Brute Similarities", "Johanssonian Investigations, De Gruyter, 2013", "MASDAB-3", "Il n’y a pas d’universaux déterminables : la ressemblance entre déterminés est brute."),
 P("Qu’est-ce qu’une montagne ?", "Aristote chez les Helvètes, Ithaque, 2014", "MASQQM", "À un certain grain, les montagnes ont des frontières nettes et naturelles : les lignes de talweg qui partent des cols."),
 P("Qu’est-ce qu’une fondue ?", "Aristote chez les Helvètes, Ithaque, 2014 · avec A. de Libera", "ALAQQF", "Le paradoxe de la fondue suisse : vin et fromage ne peuvent ni disparaître, ni rester séparés, ni coexister au même lieu."),
