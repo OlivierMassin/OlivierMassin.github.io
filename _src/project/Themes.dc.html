@@ -90,7 +90,7 @@ a.t:hover{text-decoration:underline!important;text-underline-offset:3px}
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":8200}}'>
 class Component extends DCLogic {
 renderVals() {
-const P = (t, ref, id, th, pdf) => ({ t: t, ref: ref, th: th, rec: "https://philpapers.org/rec/" + id, pdf: "https://philpapers.org/archive/" + (pdf || id), hasPdf: pdf !== false, url: pdf === false ? "https://philpapers.org/rec/" + id : "https://philpapers.org/archive/" + (pdf || id), draft: false, badge: "" });
+const P = (t, ref, id, th, pdf) => ({ t: t, ref: ref, th: th, rec: "https://philpapers.org/rec/" + id, pdf: "https://philpapers.org/archive/" + (pdf || id), hasPdf: pdf !== false, url: (typeof pdf === "string" && pdf.slice(-4) === ".pdf") ? pdf : pdf === false ? "https://philpapers.org/rec/" + id : "https://philpapers.org/archive/" + (pdf || id), draft: false, badge: "" });
 const D = (badge, t, ref, id, th, pdf) => Object.assign(P(t, ref, id, th, pdf), { draft: true, badge: badge });
 const N = false;
 const themes = [
@@ -99,7 +99,7 @@ P("Desires, Values and Norms", "The Nature of Desire, OUP, 2017", "MASDVA", "Les
 P("Survenance et fondation morales", "Manuel de métaéthique, Hermann, 2019", "MASSEF", "La survenance morale, réputée consensuelle, cache trois désaccords : son rapport à la fondation, sa base et sa modalité."),
 P("Defining Optimisms", "Hommage à Ronald de Sousa, 2022", "OLIDO", "Avoir des attentes positives n’est qu’un optimisme parmi trois : factuel, focal et axiologique."),
 P("The Reactive Theory of Emotions", "European Journal of Philosophy, 2023", "MASTRT-6", "Les émotions ne sont ni des jugements ni des perceptions de valeurs : ce sont des réactions à des valeurs appréhendées."),
-P("Le Plaisir", "Petit traité des valeurs, Ithaque, 2018", "OLILP", "Le plaisir n’est pas seulement nécessairement bon : il l’est par essence.", N),
+P("Le Plaisir", "Petit traité des valeurs, Ithaque, 2018", "OLILP", "Le plaisir n’est pas seulement nécessairement bon : il l’est par essence.", "pdf/massin-le-plaisir.pdf"),
 P("Bad by Nature, An Axiological Theory of Pain", "Routledge Handbook of Philosophy of Pain, 2017", "MASBBN", "Les douleurs sont des épisodes corporels mauvais, qui ne sont pas essentiellement conscients."),
 D("brouillon", "The Hedonic Value of Justification", "avec A. Meylan", "MASTHV-2", "La valeur de la justification active n’est expliquée ni par le fiabilisme, ni par les théories du crédit."),
 D("compte rendu", "Toni Rønnow-Rasmussen, Personal Value", "Dialectica, 2015", "MASTRP", "Compte rendu critique de la théorie de la valeur personnelle de Rønnow-Rasmussen.")
@@ -116,7 +116,7 @@ P("The Case for the Reactive View of Emotion", "Erkenntnis, à paraître · avec
 P("The Reactive Theory of Emotions", "European Journal of Philosophy, 2023", "MASTRT-6", "Les émotions ne sont ni des jugements ni des perceptions de valeurs : ce sont des réactions à des valeurs appréhendées."),
 P("Pleasure and Its Contraries", "Review of Philosophy and Psychology, 2014", "MASPAI-3", "Le plaisir a deux contraires naturels : le déplaisir et l’indifférence hédonique."),
 P("Bitter Joys and Sweet Sorrows", "Philosophical Perspectives on Negative Emotions, Routledge, 2018", "MASBJA-2", "On peut éprouver à la fois plaisir et déplaisir sans qu’ils cessent d’être contraires ; la balance hédonique n’est qu’une abstraction."),
-P("Le Plaisir", "Petit traité des valeurs, Ithaque, 2018", "OLILP", "Le plaisir n’est pas seulement nécessairement bon : il l’est par essence.", N),
+P("Le Plaisir", "Petit traité des valeurs, Ithaque, 2018", "OLILP", "Le plaisir n’est pas seulement nécessairement bon : il l’est par essence.", "pdf/massin-le-plaisir.pdf"),
 P("Suffering Pains", "Philosophy of Suffering, Routledge, 2019", "MASSP", "Douleur et souffrance ne sont ni identiques, ni espèces l’une de l’autre, ni d’un même genre."),
 P("Bad by Nature, An Axiological Theory of Pain", "Routledge Handbook of Philosophy of Pain, 2017", "MASBBN", "Les douleurs sont des épisodes corporels mauvais, qui ne sont pas essentiellement conscients."),
 P("The Intentionality of Pleasures", "Themes from Brentano, Rodopi, 2013", "MASTIO-9", "Tous les plaisirs, même corporels, sont dirigés vers des objets distincts d’eux : ce que Brentano a vu, et ce qu’il faut en garder."),

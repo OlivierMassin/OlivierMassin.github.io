@@ -90,7 +90,7 @@ a.t:hover{text-decoration:underline!important;text-underline-offset:3px}
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":8200}}'>
 class Component extends DCLogic {
 renderVals() {
-const P = (t, ref, id, th, pdf) => ({ t: t, ref: ref, th: th, rec: "https://philpapers.org/rec/" + id, pdf: "https://philpapers.org/archive/" + (pdf || id), hasPdf: pdf !== false, url: pdf === false ? "https://philpapers.org/rec/" + id : "https://philpapers.org/archive/" + (pdf || id), draft: false, badge: "" });
+const P = (t, ref, id, th, pdf) => ({ t: t, ref: ref, th: th, rec: "https://philpapers.org/rec/" + id, pdf: "https://philpapers.org/archive/" + (pdf || id), hasPdf: pdf !== false, url: (typeof pdf === "string" && pdf.slice(-4) === ".pdf") ? pdf : pdf === false ? "https://philpapers.org/rec/" + id : "https://philpapers.org/archive/" + (pdf || id), draft: false, badge: "" });
 const D = (badge, t, ref, id, th, pdf) => Object.assign(P(t, ref, id, th, pdf), { draft: true, badge: badge });
 const N = false;
 const themes = [
@@ -99,7 +99,7 @@ P("Desires, Values and Norms", "The Nature of Desire, OUP, 2017", "MASDVA", "The
 P("Survenance et fondation morales", "Manuel de métaéthique, Hermann, 2019", "MASSEF", "Moral supervenience, reputedly consensual, hides three disagreements: its relation to grounding, its base and its modality."),
 P("Defining Optimisms", "A Tribute to Ronald de Sousa, 2022", "OLIDO", "Positive expectation is only one optimism among three: factual, focal and axiological."),
 P("The Reactive Theory of Emotions", "European Journal of Philosophy, 2023", "MASTRT-6", "Emotions are neither value judgments nor value perceptions: they are reactions to apprehended values."),
-P("Le plaisir", "Petit traité des valeurs, Ithaque, 2018", "OLILP", "Pleasure is not merely necessarily good: it is good by essence.", N),
+P("Le plaisir", "Petit traité des valeurs, Ithaque, 2018", "OLILP", "Pleasure is not merely necessarily good: it is good by essence.", "pdf/massin-le-plaisir.pdf"),
 P("Bad by Nature, An Axiological Theory of Pain", "Routledge Handbook of Philosophy of Pain, 2017", "MASBBN", "Pains are bodily episodes that are bad, and they are not essentially conscious."),
 D("draft", "The Hedonic Value of Justification", "with A. Meylan", "MASTHV-2", "The value of active justification is explained neither by reliabilism nor by credit theories."),
 D("review", "Toni Rønnow-Rasmussen, Personal Value", "Dialectica, 2015", "MASTRP", "Critical review of Rønnow-Rasmussen’s theory of personal value.")
@@ -116,7 +116,7 @@ P("The Case for the Reactive View of Emotion", "Erkenntnis, forthcoming · with 
 P("The Reactive Theory of Emotions", "European Journal of Philosophy, 2023", "MASTRT-6", "Emotions are neither value judgments nor value perceptions: they are reactions to apprehended values."),
 P("Pleasure and Its Contraries", "Review of Philosophy and Psychology, 2014", "MASPAI-3", "Pleasure has two natural contraries: unpleasure and hedonic indifference."),
 P("Bitter Joys and Sweet Sorrows", "Philosophical Perspectives on Negative Emotions, Routledge, 2018", "MASBJA-2", "We can feel pleasure and unpleasure at once without their ceasing to be contraries; the hedonic balance is an abstraction."),
-P("Le plaisir", "Petit traité des valeurs, Ithaque, 2018", "OLILP", "Pleasure is not merely necessarily good: it is good by essence.", N),
+P("Le plaisir", "Petit traité des valeurs, Ithaque, 2018", "OLILP", "Pleasure is not merely necessarily good: it is good by essence.", "pdf/massin-le-plaisir.pdf"),
 P("Suffering Pains", "Philosophy of Suffering, Routledge, 2019", "MASSP", "Pain and suffering are neither identical, nor species of one another, nor of a common genus."),
 P("Bad by Nature, An Axiological Theory of Pain", "Routledge Handbook of Philosophy of Pain, 2017", "MASBBN", "Pains are bodily episodes that are bad, and they are not essentially conscious."),
 P("The Intentionality of Pleasures", "Themes from Brentano, Rodopi, 2013", "MASTIO-9", "All pleasures, bodily ones included, are directed at objects distinct from themselves: what Brentano saw, and what to keep."),
