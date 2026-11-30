@@ -25,7 +25,7 @@ a.t:hover{text-decoration:underline!important;text-underline-offset:3px}
 .quick a:hover{border-bottom-color:#7A4321}
 @media (max-width:720px){.hero{height:320px!important}.hero h1{font-size:40px!important}.hero .pt{width:72px!important;height:72px!important}}
 .foot a{color:#7A4321}
-details.th{margin-top:4px;font-size:15px} details.th summary{cursor:pointer;font-size:13px;color:#7A4321;font-weight:600;list-style:none;display:inline-block} details.th summary::-webkit-details-marker{display:none} details.th summary::before{content:"▸ ";} details.th[open] summary::before{content:"▾ ";} details.th span{display:block;margin-top:4px;color:#1B1D1F}
+li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-size:15px} details.th summary{position:absolute;right:0;top:12px;width:32px;height:32px;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:center;border-radius:50%;color:#7A4321} details.th summary:hover{background:#EFE7DC} details.th summary::-webkit-details-marker{display:none} details.th summary::before{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-4px;transition:transform .15s} details.th[open] summary::before{transform:rotate(-135deg);margin-top:4px} details.th span{display:block;margin-top:6px;color:#1B1D1F}
 </style>
 </helmet>
 <div style="font-family: Inter, system-ui, sans-serif; color: #1B1D1F; background: #FAF7F1; font-size: 16px; line-height: 1.55">
@@ -72,12 +72,12 @@ details.th{margin-top:4px;font-size:15px} details.th summary{cursor:pointer;font
 <p style="margin: 0 0 16px; color: #5A5F63; font-size: 15px">{{g.intro}}</p>
 <ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #E5DCCF">
 <sc-for list="{{g.items}}" as="it" hint-placeholder-count="6">
-<li style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">{{it.y}}</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="{{it.url}}" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">{{it.t}}</a>
 <span style="display: block; font-size: 14px; color: #5A5F63">{{it.ref}}</span>
-<sc-if value="{{it.hasTh}}" hint-placeholder-val="{{ false }}"><details class="th"><summary>Summary</summary><span>{{it.th}}</span></details></sc-if>
+<sc-if value="{{it.hasTh}}" hint-placeholder-val="{{ false }}"><details class="th"><summary aria-label="Summary" title="Summary"></summary><span>{{it.th}}</span></details></sc-if>
 </span>
 </li>
 </sc-for>
