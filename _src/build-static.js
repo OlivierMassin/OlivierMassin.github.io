@@ -2,7 +2,7 @@
 const fs = require('fs'), path = require('path');
 const SRC = process.argv[2], OUT = process.argv[3];
 const MAP = { 'Main': 'index', 'Themes': 'themes', 'Liste': 'liste', 'Enseignement': 'enseignement', 'Medias': 'medias',
-  'EN': 'en', 'EN_Topics': 'en-topics', 'EN_List': 'en-list' };
+  'EN': 'en', 'EN_Topics': 'en-topics', 'EN_List': 'en-list', 'Contact': 'contact', 'EN_Contact': 'en-contact' };
 const BLOBS = { '/_blob/efa9e3539d125dce5e4e4a65fe74d190': 'img/banniere.jpg', '/_blob/3d4d281204cc6120ff633809f669f3ff': 'img/portrait.jpg', '/_blob/c82d0fc3971800f9ff6ea69ae1c9eb43': 'cv-massin.pdf' };
 const BASE = process.env.BASE || 'https://oliviermassin.github.io';
 const DESC = { fr: 'Olivier Massin, philosophe, professeur à l’Université de Neuchâtel : théorie des valeurs, métaéthique, philosophie politique, ontologie sociale, philosophie de l’esprit. Publications, conférences, chroniques.', en: 'Olivier Massin, philosopher, professor at the University of Neuchâtel: value theory, metaethics, political philosophy, social ontology, philosophy of mind. Publications, talks, columns.' };
