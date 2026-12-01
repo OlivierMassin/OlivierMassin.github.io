@@ -68,7 +68,7 @@ ${helmet.trim()}
 </head>
 <body>
 ${html.trim()}
-<p style="max-width: 1120px; margin: 0 auto; padding: 0 24px 32px; font-size: 12px; color: #8A8F93">${lang === 'en' ? 'Last updated: ' : 'Dernière mise à jour : '}${new Date().toLocaleDateString(lang === 'en' ? 'en-GB' : 'fr-CH', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
+<p style="max-width: 1120px; margin: 0 auto; padding: 0 24px 32px; font-size: 12px; color: #8A8F93">${lang === 'en' ? 'Last updated: ' : 'Dernière mise à jour : '}${new Date().toLocaleDateString(lang === 'en' ? 'en-GB' : 'fr-CH', { day: 'numeric', month: 'long', year: 'numeric' }).replace(/^1 /, lang === 'en' ? '1 ' : '1er ')}</p>
 </body>
 </html>
 `;
