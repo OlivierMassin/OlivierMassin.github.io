@@ -20,6 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
+.f,.f0{display:block;position:relative;top:-16px;height:0}.flt{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.flt a{text-decoration:none;border:1px solid #CFC4B4;border-radius:999px;padding:7px 15px;font-size:15px;font-weight:500;color:#7A4321;background:#FFFFFF}.flt a:hover{border-color:#7A4321}.jump{margin:0;font-size:14px;color:#5A5F63}body:not(:has(.f:target)) .flt a.all,body:has(#f-es:target) .flt a[href="#f-es"],body:has(#f-va:target) .flt a[href="#f-va"],body:has(#f-so:target) .flt a[href="#f-so"],body:has(#f-me:target) .flt a[href="#f-me"],body:has(#f-hi:target) .flt a[href="#f-hi"]{background:#7A4321;color:#FFFFFF;border-color:#7A4321}body:has(#f-es:target) li.pub:not([data-d~="es"]){display:none!important}body:has(#f-es:target) section[id]:not(:has(li.pub[data-d~="es"])){display:none}body:has(#f-va:target) li.pub:not([data-d~="va"]){display:none!important}body:has(#f-va:target) section[id]:not(:has(li.pub[data-d~="va"])){display:none}body:has(#f-so:target) li.pub:not([data-d~="so"]){display:none!important}body:has(#f-so:target) section[id]:not(:has(li.pub[data-d~="so"])){display:none}body:has(#f-me:target) li.pub:not([data-d~="me"]){display:none!important}body:has(#f-me:target) section[id]:not(:has(li.pub[data-d~="me"])){display:none}body:has(#f-hi:target) li.pub:not([data-d~="hi"]){display:none!important}body:has(#f-hi:target) section[id]:not(:has(li.pub[data-d~="hi"])){display:none}
 body{margin:0;background:#FAF7F1}
 a{color:#7A4321}a:hover{color:#5A2F15}
 a.t,a.t:link,a.t:visited{text-decoration:none!important}
@@ -61,19 +62,13 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </a>
 </div>
 </header>
-<nav aria-label="Publications" style="max-width: 1120px; margin: 0 auto; padding: 28px 24px 0; display: flex; flex-wrap: wrap; gap: 10px"><a href="en-list.html" style="text-decoration: none; padding: 8px 16px; border-radius: 999px; font-size: 15px; font-weight: 500; background: #7A4321; color: #FFFFFF" aria-current="page">Full list</a><a href="en-topics.html" style="text-decoration: none; padding: 8px 16px; border-radius: 999px; font-size: 15px; font-weight: 500; border: 1px solid #CFC4B4; color: #7A4321">By topic</a></nav>
 
 <section style="max-width: 1120px; margin: 0 auto; padding: 32px 24px 24px">
-<h1 style="margin: 0 0 16px; font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 48px; line-height: 1.1">Full list</h1>
-<p style="margin: 0 0 24px; max-width: 680px; color: #3D4246">Papers, newest first, then books and edited volumes, dissertations, reviews, drafts and lecture notes.</p>
-<nav aria-label="Sections" style="display: flex; flex-wrap: wrap; gap: 8px">
-<a href="#papers" style="text-decoration: none; border: 1px solid #CFC4B4; border-radius: 999px; padding: 6px 14px; font-size: 14px">Papers</a>
-<a href="#books" style="text-decoration: none; border: 1px solid #CFC4B4; border-radius: 999px; padding: 6px 14px; font-size: 14px">Books</a>
-<a href="#theses" style="text-decoration: none; border: 1px solid #CFC4B4; border-radius: 999px; padding: 6px 14px; font-size: 14px">Dissertations</a>
-<a href="#reviews" style="text-decoration: none; border: 1px solid #CFC4B4; border-radius: 999px; padding: 6px 14px; font-size: 14px">Reviews</a>
-<a href="#drafts" style="text-decoration: none; border: 1px solid #CFC4B4; border-radius: 999px; padding: 6px 14px; font-size: 14px">Drafts</a>
-<a href="#notes" style="text-decoration: none; border: 1px solid #CFC4B4; border-radius: 999px; padding: 6px 14px; font-size: 14px">Lecture notes</a>
-</nav>
+<h1 style="margin: 0 0 16px; font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 48px; line-height: 1.1">Publications</h1>
+<p style="margin: 0 0 24px; max-width: 680px; color: #3D4246">Newest first, in full or by area. The arrow unfolds the abstract.</p>
+<span id="f-es" class="f"></span><span id="f-va" class="f"></span><span id="f-so" class="f"></span><span id="f-me" class="f"></span><span id="f-hi" class="f"></span><span id="tout" class="f0"></span>
+<nav aria-label="Areas" class="flt"><a href="#tout" class="all">All</a><a href="#f-es">Mind and perception</a><a href="#f-va">Values and norms</a><a href="#f-so">Law, society, economics</a><a href="#f-me">Metaphysics</a><a href="#f-hi">History of philosophy</a></nav>
+<p class="jump">Go to: <a href="#papers">Papers</a> · <a href="#books">Books</a> · <a href="#theses">Dissertations</a> · <a href="#reviews">Reviews</a> · <a href="#drafts">Drafts</a> · <a href="#notes">Lecture notes</a></p>
 </section>
 
 <div style="max-width: 1120px; margin: 0 auto; padding: 24px 24px 80px; display: flex; flex-direction: column; gap: 56px">
@@ -83,7 +78,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 <p style="margin: 0 0 16px; color: #5A5F63; font-size: 15px">Articles and chapters.</p>
 <ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #E5DCCF">
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es va" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">forthc.</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/rec/MLLTCF" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Case for the Reactive View of Emotion</a>
@@ -92,7 +87,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">forthc.</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://doi.org/10.1007/s11245-026-10513-3" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Mixed Feelings Defended: The Possibility, Reality, and Ubiquity of Mixed Affects</a>
@@ -101,7 +96,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">forthc.</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/s/%22Effort%20and%20Knowledge%20of%20Abilities%22" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Effort and Knowledge of Abilities</a>
@@ -110,7 +105,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2027</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://scholarlypublishingcollective.org/uip/apq" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Artifact Kinds, Functions, and Capacities</a>
@@ -119,7 +114,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="so" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2026</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/rec/DECGWR" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Games without Rules</a>
@@ -128,7 +123,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="so me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2025</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTPC-6" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Pure Commodity Theory of Money</a>
@@ -137,7 +132,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="so hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2025</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTOO-10" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Ontology of Liberties, Reconciling Reinach and Hohfeld</a>
@@ -146,7 +141,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="so hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2025</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/ALESCA-4" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">So Close and Yet So Far, Reinach and Gilbert on Promises</a>
@@ -155,7 +150,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2025</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/KATAAC-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Artifact-Functions: A Capacity-Based Approach</a>
@@ -164,7 +159,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2024</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTNA-4" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Nature and Difficulty of Physical Efforts</a>
@@ -173,7 +168,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2024</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/TOYTIB-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Interconnection between Artifacts and Realizable Entities</a>
@@ -182,7 +177,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es va" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2023</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTRT-6" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Reactive Theory of Emotions</a>
@@ -191,7 +186,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="so" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2023</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/KOSAPF" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">A Plea for Descriptive Social Ontology</a>
@@ -200,7 +195,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2023</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/KOSASE" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">A Socratic Essentialist Defense of Non-Verbal Definitional Disputes</a>
@@ -209,7 +204,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2022</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/BEREAT-31" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Efforts and Their Feelings</a>
@@ -218,7 +213,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="va es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2022</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/OLIDO" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Defining Optimisms</a>
@@ -227,7 +222,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2022</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/OLIRPF" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Resisting Phenomenalism, From Bodily Experience to Mind-Independence</a>
@@ -236,7 +231,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2021</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/rec/MASRIA-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Resolve Is Always Effortful</a>
@@ -245,7 +240,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="so" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2021</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MERCCC" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Common Core Conformant Definitions for an Ontology of Commercial Exchange</a>
@@ -254,7 +249,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2020</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/OLIQIP" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">“Unless I put my hand into his side, I will not believe”. The Epistemic Privilege of Touch</a>
@@ -263,7 +258,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2019</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/OLIRK" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Realism’s Kick</a>
@@ -272,7 +267,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2019</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASSP" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Suffering Pains</a>
@@ -281,7 +276,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="va" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2019</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASSEF" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Survenance et fondation morales</a>
@@ -290,7 +285,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="va" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2019</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASDL-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">De l’optimisme</a>
@@ -299,7 +294,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2018</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASBJA-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Bitter Joys and Sweet Sorrows</a>
@@ -308,7 +303,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2018</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASBC-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Brentanian Continua</a>
@@ -317,7 +312,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es va" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2018</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="pdf/massin-le-plaisir.pdf" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Le plaisir</a>
@@ -326,7 +321,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2017</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTCO-12" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Composition of Forces</a>
@@ -335,7 +330,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="so hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2017</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTMO-20" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Metaphysics of Ownership: A Reinachian Account</a>
@@ -344,7 +339,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="so" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2017</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/OLITMO-9" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Metaphysics of Economic Exchanges</a>
@@ -353,7 +348,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2017</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASIPA-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Is Purple a Red and Blue Chessboard? Brentano on Colour Mixtures</a>
@@ -362,7 +357,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2017</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTAD-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Towards a Definition of Efforts</a>
@@ -371,7 +366,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="va es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2017</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASDVA" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Desires, Values and Norms</a>
@@ -380,7 +375,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2017</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/OLIBOS" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Brentano on Sensations and Sensory Qualities</a>
@@ -389,7 +384,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es va" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2017</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASBBN" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Bad by Nature, An Axiological Theory of Pain</a>
@@ -398,7 +393,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2015</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/rec/DEVT" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Touch</a>
@@ -407,7 +402,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="so hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2015</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASQQL" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Qu’est-ce que la propriété ? Une approche reinachienne</a>
@@ -416,7 +411,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2014</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASPAI-3" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Pleasure and Its Contraries</a>
@@ -425,7 +420,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2014</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/rec/MEYLMC" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">La métaphysique, c’est la science de l’être en tant qu’être, ou bien ?</a>
@@ -434,7 +429,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2014</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASQQM" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Qu’est-ce qu’une montagne ?</a>
@@ -443,7 +438,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2014</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/ALAQQF" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Qu’est-ce qu’une fondue ?</a>
@@ -452,7 +447,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2014</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASLDS-4" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">L’étoffe du sensible</a>
@@ -461,7 +456,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2014</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASQVC" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Quand vouloir, c’est faire</a>
@@ -470,7 +465,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2014</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASMCL" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Mélanges chromatiques : la théorie brentanienne des couleurs multiples à la loupe</a>
@@ -479,7 +474,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2013</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASDAB-3" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Determinables and Brute Similarities</a>
@@ -488,7 +483,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2013</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTIO-9" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Intentionality of Pleasures</a>
@@ -497,7 +492,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2011</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASREE" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Résistance et existence</a>
@@ -506,7 +501,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2011</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASJAE" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Joies amères et douces peines</a>
@@ -515,7 +510,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2011</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASLMD" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Le mutisme des sens</a>
@@ -524,7 +519,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2009</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/OLITMO-4" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Metaphysics of Forces</a>
@@ -533,7 +528,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2006</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASCCR-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Complementarity Cannot Resolve the Emergence–Reduction Debate: Reply to Harré</a>
@@ -542,7 +537,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2003</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTEP" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Toucher et proprioception</a>
@@ -559,7 +554,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 <p style="margin: 0 0 16px; color: #5A5F63; font-size: 15px">Books, journal issues and collections edited.</p>
 <ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #E5DCCF">
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="so va" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">forthc.</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://www.sagw.ch/en/spg/symposium" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Studia philosophica 2026: Neutrality</a>
@@ -568,7 +563,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2025–</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://link.springer.com/journal/11229" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Philosophy of Effort</a>
@@ -577,7 +572,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es hi" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2021</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/rec/OLIDLP" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Décrire. La psychologie de Franz Brentano</a>
@@ -586,7 +581,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2014</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASACL" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Aristote chez les Helvètes. Douze essais de métaphysique helvétique</a>
@@ -603,7 +598,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 <p style="margin: 0 0 16px; color: #5A5F63; font-size: 15px">Two doctoral dissertations.</p>
 <ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #E5DCCF">
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es va" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2011</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASOP" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">On Pleasures</a>
@@ -612,7 +607,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2010</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASLDT" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">L’objectivité du toucher</a>
@@ -629,7 +624,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 <p style="margin: 0 0 16px; color: #5A5F63; font-size: 15px"></p>
 <ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #E5DCCF">
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="va" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2015</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTRP" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Toni Rønnow-Rasmussen, Personal Value</a>
@@ -638,7 +633,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2015</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/rec/MASTFS-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Matthew Fulkerson, The First Sense</a>
@@ -655,7 +650,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 <p style="margin: 0 0 16px; color: #5A5F63; font-size: 15px">Unpublished or work in progress. Comments welcome.</p>
 <ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #E5DCCF">
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">draft</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTAA-3" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Touch as a Sense of Force</a>
@@ -664,7 +659,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="va" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">draft</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTHV-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Hedonic Value of Justification</a>
@@ -673,7 +668,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">draft</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/rec/MASI-3" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Impenetrability</a>
@@ -682,7 +677,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASIDO-5" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">In Defence of Mixed Feelings</a>
@@ -691,7 +686,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASAT-6" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Against Tropes</a>
@@ -700,7 +695,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTIO-24" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Irreducibility of Pleasure to Desire</a>
@@ -709,7 +704,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTNO-9" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Nature of Pleasantness</a>
@@ -718,7 +713,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTPO-24" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Phenomenology of Mind-Independence</a>
@@ -727,7 +722,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASTSD-3" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">The Self-World Dualism and Neutral Monism</a>
@@ -736,7 +731,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASWCD-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Why Colours Don’t Resist</a>
@@ -745,7 +740,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASKOI" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Kinds of Impenetrability</a>
@@ -754,7 +749,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="me" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASLPD-25" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">La possibilité du contact</a>
@@ -763,7 +758,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASLBD-3" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">La bipolarité du toucher</a>
@@ -772,7 +767,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASIEM" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Illusion et milieu perceptif</a>
@@ -781,7 +776,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASIED" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Illusion et dépiction : la surface invisible</a>
@@ -798,7 +793,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 <p style="margin: 0 0 16px; color: #5A5F63; font-size: 15px">Course handouts, in French.</p>
 <ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #E5DCCF">
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2021</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="pdf/massin-introduction-logique.pdf" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Introduction à la logique. Logique des propositions et logique des prédicats</a>
@@ -807,7 +802,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="va" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASIL" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Introduction à la philosophie morale</a>
@@ -816,7 +811,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASLCE-2" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Le corps et l’esprit, partie 1</a>
@@ -825,7 +820,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="es" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASLCE-3" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Le corps et l’esprit, partie 2</a>
@@ -834,7 +829,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 </span>
 </li>
 
-<li class="pub" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
+<li class="pub" data-d="so" style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #E5DCCF">
 <span style="flex: 0 0 88px; font-size: 14px; font-weight: 600; color: #7A4321">2008</span>
 <span style="flex: 999 1 480px; min-width: 0">
 <a class="t" href="https://philpapers.org/archive/MASIES" style="color: #1B1D1F; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.3">Individu et société</a>
@@ -848,7 +843,7 @@ li.pub{position:relative;padding-right:40px!important} details.th{margin:0;font-
 
 </div>
 
-<footer style="border-top: 1px solid #E5DCCF; max-width: 1120px; margin: 0 auto; padding: 32px 24px 48px; font-size: 14px; color: #5A5F63">Kept up to date from PhilPapers · <a href="en-topics.html">By topic</a></footer>
+<footer style="border-top: 1px solid #E5DCCF; max-width: 1120px; margin: 0 auto; padding: 32px 24px 48px; font-size: 14px; color: #5A5F63">Kept up to date from PhilPapers.</footer>
 
 <footer class="foot" style="border-top: 1px solid #E5DCCF; max-width: 1120px; margin: 0 auto; padding: 24px 24px 48px; font-size: 14px; color: #5A5F63; line-height: 1.9">Olivier Massin · Full Professor of Philosophy, University of Neuchâtel · <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#111;&#108;&#105;&#118;&#105;&#101;&#114;&#46;&#109;&#97;&#115;&#115;&#105;&#110;&#64;&#117;&#110;&#105;&#110;&#101;&#46;&#99;&#104;">&#111;&#108;&#105;&#118;&#105;&#101;&#114;&#46;&#109;&#97;&#115;&#115;&#105;&#110;&#64;&#117;&#110;&#105;&#110;&#101;&#46;&#99;&#104;</a> · <a href="en.html">← Home</a><br><a href="https://philpeople.org/profiles/olivier-massin">PhilPeople</a> · <a href="https://www.youtube.com/@oliviermassin">YouTube</a> · <a href="https://www.letemps.ch/profil/olivier-massin-1"><em>Le Temps</em></a> · <a href="https://avisdexperts.ch/fr/user/15504">RTS</a> · <a href="https://www.unine.ch/philo">Institute of Philosophy</a> · <a href="https://swissonto.ch">SCOR</a></footer>
 </div>
