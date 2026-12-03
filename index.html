@@ -72,10 +72,10 @@ a.t:hover{text-decoration:underline!important;text-underline-offset:3px}
 </div>
 <p class="quick" style="margin: 20px 0 0; font-size: 15px; color: #5A5F63; line-height: 2"><a href="https://philpeople.org/profiles/olivier-massin">PhilPeople</a> · <a href="https://orcid.org/0000-0002-3949-4429">ORCID</a> · <a href="https://oliviermassin.substack.com">Substack</a> · <a href="https://scholar.google.com/citations?user=W6cPXxAAAAAJ">Google Scholar</a></p>
 </div>
-<aside style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E5DCCF; border-radius: 12px; padding: 24px">
+<aside id="next-talk" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E5DCCF; border-radius: 12px; padding: 24px">
 <p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7A4321; font-weight: 600">Prochaine intervention</p>
-<p style="margin: 0 0 6px; font-family: Newsreader, Georgia, serif; font-size: 24px; line-height: 1.2">Ce que l’IA laisse au soignant</p>
-<p style="margin: 0 0 16px; color: #3D4246; font-size: 15px">Vendredi 4 décembre 2026, 11 h 45 · Masterclass Médecine d’urgence, Paris</p>
+<p id="next-title" style="margin: 0 0 6px; font-family: Newsreader, Georgia, serif; font-size: 24px; line-height: 1.2">Ce que l’IA laisse au soignant</p>
+<p id="next-when" style="margin: 0 0 16px; color: #3D4246; font-size: 15px">Vendredi 4 décembre 2026, 11 h 45 · Masterclass Médecine d’urgence, Paris</p>
 <a href="#conferences" style="font-size: 15px; font-weight: 500">Toutes les conférences →</a>
 </aside>
 </section>
@@ -100,28 +100,28 @@ a.t:hover{text-decoration:underline!important;text-underline-offset:3px}
 <div style="display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 420px; min-width: 0">
 <h3 style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7A4321">À venir</h3>
-<ul style="list-style: none; margin: 0; padding: 0">
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; font-weight: 600; color: #7A4321">4 déc. 2026</span><span><span style="font-weight: 500">Ce que l’IA laisse au soignant</span><br><span style="font-size: 14px; color: #5A5F63">Masterclass Médecine d’urgence · Paris</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; font-weight: 600; color: #7A4321">24–25 juin 2027</span><span><span style="font-weight: 500">Richesse et échange</span><br><span style="font-size: 14px; color: #5A5F63">Rencontre, organisation · Neuchâtel</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF; border-bottom: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; font-weight: 600; color: #7A4321">6–8 juil. 2027</span><span><span style="font-weight: 500">École d’été CUSO : Reinach et Hohfeld</span><br><span style="font-size: 14px; color: #5A5F63">Avec Ralf Bader · Fribourg</span></span></li>
+<ul id="talks-up" style="list-style: none; margin: 0; padding: 0">
+<li data-date="2026-12-04" data-aside="Vendredi 4 décembre 2026, 11 h 45 · Masterclass Médecine d’urgence, Paris" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; font-weight: 600; color: #7A4321">4 déc. 2026</span><span><span style="font-weight: 500">Ce que l’IA laisse au soignant</span><br><span style="font-size: 14px; color: #5A5F63">Masterclass Médecine d’urgence · Paris</span></span></li>
+<li data-date="2027-06-25" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; font-weight: 600; color: #7A4321">24–25 juin 2027</span><span><span style="font-weight: 500">Richesse et échange</span><br><span style="font-size: 14px; color: #5A5F63">Rencontre, organisation · Neuchâtel</span></span></li>
+<li data-date="2027-07-08" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF; border-bottom: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; font-weight: 600; color: #7A4321">6–8 juil. 2027</span><span><span style="font-weight: 500">École d’été CUSO : Reinach et Hohfeld</span><br><span style="font-size: 14px; color: #5A5F63">Avec Ralf Bader · Fribourg</span></span></li>
 </ul>
 </div>
 <div style="flex: 1 1 420px; min-width: 0">
 <h3 style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #5A5F63">Passées</h3>
-<ul style="list-style: none; margin: 0; padding: 0">
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">2 déc. 2026</span><span><span style="font-weight: 500">Institutions without Rules</span><br><span style="font-size: 14px; color: #5A5F63">Political Philosophy Colloquium · Université de Zurich</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">1<sup>er</sup> déc. 2026</span><span><span style="font-weight: 500">Defining Conservatism</span><br><span style="font-size: 14px; color: #5A5F63">Séminaire sur le conservatisme · Université de Zurich</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">27 nov. 2026</span><span><span style="font-weight: 500">Le bonheur</span><br><span style="font-size: 14px; color: #5A5F63">Université du 3e âge · Neuchâtel</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">20 nov. 2026</span><span><span style="font-weight: 500">Institutions without Rules</span><br><span style="font-size: 14px; color: #5A5F63">Séminaire d’ontologie sociale · Université de la Suisse italienne (en ligne)</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">30 oct. 2026</span><span><span style="font-weight: 500">The Pure Commodity Theory of Money</span><br><span style="font-size: 14px; color: #5A5F63">Atelier « Ontology of Money and Beyond » · Neuchâtel</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">29 oct. 2026</span><span><span style="font-weight: 500">Difficult Actions</span><br><span style="font-size: 14px; color: #5A5F63">Workshop « Difficult Actions » · Vrije Universiteit Amsterdam</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">août 2026</span><span><span style="font-weight: 500">Institutions without Rules</span><br><span style="font-size: 14px; color: #5A5F63">Immunity Violations Workshop · Université de Fribourg</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">27 mai 2026</span><span><span style="font-weight: 500">La vie en woke : l’extension du domaine de l’injuste</span><br><span style="font-size: 14px; color: #5A5F63">Nouvelle Société Helvétique · Genève</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">26 mai 2026</span><span><span style="font-weight: 500">Voir la vie en woke. L’extension du domaine de l’injustice ?</span><br><span style="font-size: 14px; color: #5A5F63">Société valaisanne de philosophie · Médiathèque de Sion</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">26 mai 2026</span><span><span style="font-weight: 500">Qu’est-ce que le wokisme ?</span><br><span style="font-size: 14px; color: #5A5F63">Lycée-Collège des Creusets · Sion</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">21–22 mai 2026</span><span><span style="font-weight: 500">Happiness</span><br><span style="font-size: 14px; color: #5A5F63">Colloque Thumos · Université de Genève</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">24 avr. 2026</span><span><span style="font-weight: 500">The Norms of Desire</span><br><span style="font-size: 14px; color: #5A5F63">Workshop on Desire · University College Dublin</span></span></li>
-<li style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF; border-bottom: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">19 mars 2026</span><span><span style="font-weight: 500">Qu’est-ce qu’une urgence ?</span><br><span style="font-size: 14px; color: #5A5F63">Workshop GESICA, IA et santé · Besançon (en visio)</span></span></li>
+<ul id="talks-past" style="list-style: none; margin: 0; padding: 0">
+<li data-date="2026-12-02" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">2 déc. 2026</span><span><span style="font-weight: 500">Institutions without Rules</span><br><span style="font-size: 14px; color: #5A5F63">Political Philosophy Colloquium · Université de Zurich</span></span></li>
+<li data-date="2026-12-01" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">1<sup>er</sup> déc. 2026</span><span><span style="font-weight: 500">Defining Conservatism</span><br><span style="font-size: 14px; color: #5A5F63">Séminaire sur le conservatisme · Université de Zurich</span></span></li>
+<li data-date="2026-11-27" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">27 nov. 2026</span><span><span style="font-weight: 500">Le bonheur</span><br><span style="font-size: 14px; color: #5A5F63">Université du 3e âge · Neuchâtel</span></span></li>
+<li data-date="2026-11-20" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">20 nov. 2026</span><span><span style="font-weight: 500">Institutions without Rules</span><br><span style="font-size: 14px; color: #5A5F63">Séminaire d’ontologie sociale · Université de la Suisse italienne (en ligne)</span></span></li>
+<li data-date="2026-10-30" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">30 oct. 2026</span><span><span style="font-weight: 500">The Pure Commodity Theory of Money</span><br><span style="font-size: 14px; color: #5A5F63">Atelier « Ontology of Money and Beyond » · Neuchâtel</span></span></li>
+<li data-date="2026-10-29" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">29 oct. 2026</span><span><span style="font-weight: 500">Difficult Actions</span><br><span style="font-size: 14px; color: #5A5F63">Workshop « Difficult Actions » · Vrije Universiteit Amsterdam</span></span></li>
+<li data-date="2026-08-19" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">août 2026</span><span><span style="font-weight: 500">Institutions without Rules</span><br><span style="font-size: 14px; color: #5A5F63">Immunity Violations Workshop · Université de Fribourg</span></span></li>
+<li data-date="2026-05-27" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">27 mai 2026</span><span><span style="font-weight: 500">La vie en woke : l’extension du domaine de l’injuste</span><br><span style="font-size: 14px; color: #5A5F63">Nouvelle Société Helvétique · Genève</span></span></li>
+<li data-date="2026-05-26" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">26 mai 2026</span><span><span style="font-weight: 500">Voir la vie en woke. L’extension du domaine de l’injustice ?</span><br><span style="font-size: 14px; color: #5A5F63">Société valaisanne de philosophie · Médiathèque de Sion</span></span></li>
+<li data-date="2026-05-26" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">26 mai 2026</span><span><span style="font-weight: 500">Qu’est-ce que le wokisme ?</span><br><span style="font-size: 14px; color: #5A5F63">Lycée-Collège des Creusets · Sion</span></span></li>
+<li data-date="2026-05-22" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">21–22 mai 2026</span><span><span style="font-weight: 500">Happiness</span><br><span style="font-size: 14px; color: #5A5F63">Colloque Thumos · Université de Genève</span></span></li>
+<li data-date="2026-04-24" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">24 avr. 2026</span><span><span style="font-weight: 500">The Norms of Desire</span><br><span style="font-size: 14px; color: #5A5F63">Workshop on Desire · University College Dublin</span></span></li>
+<li data-date="2026-03-19" style="display: flex; gap: 20px; padding: 16px 0; border-top: 1px solid #E5DCCF; border-bottom: 1px solid #E5DCCF"><span style="flex: 0 0 100px; font-size: 14px; color: #5A5F63">19 mars 2026</span><span><span style="font-weight: 500">Qu’est-ce qu’une urgence ?</span><br><span style="font-size: 14px; color: #5A5F63">Workshop GESICA, IA et santé · Besançon (en visio)</span></span></li>
 </ul>
 <p style="margin: 16px 0 0; font-size: 14px"><a href="https://www.youtube.com/playlist?list=PL4NrG5NJr797HcuVhkA31ZlLdX6IBLXF9">Conférences enregistrées sur YouTube →</a></p>
 </div>
@@ -160,5 +160,22 @@ a.t:hover{text-decoration:underline!important;text-underline-offset:3px}
 
 </div>
 <p style="max-width: 1120px; margin: 0 auto; padding: 0 24px 32px; font-size: 12px; color: #8A8F93">Dernière mise à jour : 3 décembre 2026</p>
+<script>
+/* Conférences : classe automatiquement à venir / passées selon la date du jour (attribut data-date = dernier jour). */
+(function(){
+var d=new Date(),today=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+var up=document.getElementById('talks-up'),past=document.getElementById('talks-past');if(!up||!past)return;
+var all=[].slice.call(up.children).concat([].slice.call(past.children)).filter(function(li){return li.getAttribute('data-date');});
+var U=all.filter(function(li){return li.getAttribute('data-date')>=today;}).sort(function(a,b){return a.getAttribute('data-date')<b.getAttribute('data-date')?-1:1;});
+var P=all.filter(function(li){return li.getAttribute('data-date')<today;}).sort(function(a,b){return a.getAttribute('data-date')<b.getAttribute('data-date')?1:-1;});
+function fill(ul,arr,isUp){while(ul.firstChild)ul.removeChild(ul.firstChild);arr.forEach(function(li,i){var s=li.children[0];s.style.fontWeight=isUp?'600':'';s.style.color=isUp?'#7A4321':'#5A5F63';li.style.borderBottom=(i==arr.length-1)?'1px solid #E5DCCF':'';ul.appendChild(li);});}
+fill(up,U,true);fill(past,P,false);
+var box=document.getElementById('next-talk');if(!box)return;
+if(!U.length){box.style.display='none';return;}
+var n=U[0],parts=n.children[1].querySelectorAll('span');
+document.getElementById('next-title').textContent=parts[0].textContent;
+document.getElementById('next-when').textContent=n.getAttribute('data-aside')||(n.children[0].textContent+' · '+(parts[1]?parts[1].textContent:''));
+})();
+</script>
 </body>
 </html>
